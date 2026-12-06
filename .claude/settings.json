@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "agency-crew-marketplace": {
+      "source": { "source": "github", "repo": "zorrobem/agency-crew" }
+    }
+  },
+  "enabledPlugins": {
+    "agency-crew@agency-crew-marketplace": true
+  }
+}
